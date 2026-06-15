@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, useRef } from "react";
+import  { useState } from 'react';
 
 // ─── Design Tokens ──────────────────────────────────────────────────────────
 // Deep slate base, electric violet accent, phosphor-green status indicators
@@ -35,14 +35,14 @@ const MOCK_WORKFLOWS = [
   { id: "wf4", name: "AI Digest → Facebook + LinkedIn", status: "DRAFT", trigger: "RSS Feed", actions: ["Facebook", "LinkedIn"], runCount: 0, lastRun: "Never", successRate: 0 },
 ];
 
-const MOCK_STATS = {
-  articlesProcessed: 2847,
-  postsPublished: 11204,
-  failedAutomations: 47,
-  activeWorkflows: 2,
-  successRate: 98.6,
-  avgPublishTime: "1.2s",
-};
+//const MOCK_STATS = {
+  //articlesProcessed: 2847,
+  //postsPublished: 11204,
+ // failedAutomations: 47,
+ // activeWorkflows: 2,
+ // successRate: 98.6,
+ // avgPublishTime: "1.2s",
+//};
 
 const MOCK_LOGS = [
   { id: "l1", level: "INFO", event: "ARTICLE_PROCESSED", message: "New article detected: 'OpenAI releases GPT-5 mini'", workflow: "Tech News → Twitter + LinkedIn", time: "2 min ago" },
@@ -1379,7 +1379,7 @@ function AuthPage({ mode, onLogin }) {
 
 export default function ContentFlowApp() {
   const [isAuthed, setIsAuthed] = useState(false);
-  const [authMode, setAuthMode] = useState("login");
+  const [authMode] = useState("login");
   const [activePage, setActivePage] = useState("dashboard");
   const [showWorkflowBuilder, setShowWorkflowBuilder] = useState(false);
 
